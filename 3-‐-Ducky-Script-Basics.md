@@ -52,3 +52,34 @@ The DELAY command instructs the Shadow Duck to momentarily pause the execution o
 ```
 DELAY <time in ms>
 ```
+
+## Keystroke Injection
+
+**_STRING_**
+The STRING command keystroke injects (types) a series of keystrokes. STRING will automatically interpret uppercase letters by holding the SHIFT modifier key where necessary. The STRING command will also automatically press the SPACE cursor key, however trailing spaces will be omitted.
+
+```
+STRING The quick brown fox jumps over the lazy dog
+```
+
+**_STRING_**
+The STRINGLN command, like STRING, will inject a series of keystrokes then terminate with a carriage return (ENTER).
+
+```
+STRINGLN      _      _      _      USB       _      _      _
+STRINGLN   __(.)< __(.)> __(.)=   Rubber   >(.)__ <(.)__ =(.)__
+STRINGLN   \___)  \___)  \___)    Ducky!    (___/  (___/  (___/
+```
+
+**_STRING BLOCKS_**
+STRING blocks can be used effectively to convert multiple lines into one without needing to prepend each line with STRING
+STRING blocks strip leading white space and ignore new lines!
+
+```
+STRING
+    a
+    b
+    c
+END_STRING
+```
+
