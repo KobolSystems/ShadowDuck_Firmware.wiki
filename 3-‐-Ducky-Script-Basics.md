@@ -41,3 +41,14 @@ REM_BLOCK DOCUMENTATION
 END_REM 
 ```
 
+## Delays
+Most people type around 40 words per minute, while hackers might type faster, around 100-120 words per minute. However, this speed is still very slow compared to how quickly computers process information.
+
+When we type commands on a keyboard, there's a natural delay because humans are much slower than computers. Even our fastest typing is no match for modern computers processing billions of instructions every second.
+
+**_DELAY_**
+The DELAY command instructs the Shadow Duck to momentarily pause the execution of the payload. This is useful when deploying a payload which must "wait" for an element — such as a window — to load. The DELAY command accepts the time parameter in milliseconds.
+
+```
+DELAY <time in ms>
+```
